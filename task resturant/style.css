@@ -1,0 +1,14 @@
+.home{
+    background-image:url(./images/bg.jpg);
+    background-color: blue;
+    background-size: cover;
+    background-position: center center;
+}
+.img{
+   display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: white;
+height: 100vh;
+}
